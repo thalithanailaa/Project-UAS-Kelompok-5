@@ -79,7 +79,6 @@
     shipments = DEFAULT_SHIPS.slice();
   }
 
-  // Sync any checkout orders from localStorage ('sk-orders') that aren't in shipments yet
   var changed = false;
   orders.forEach(function (o) {
     if (!shipments.some(function (sh) { return sh.id === o.id; })) {
@@ -110,7 +109,6 @@
     try { localStorage.setItem(SHIP_KEY, JSON.stringify(shipments)); } catch (e) {}
   }
 
-  // Sidebar Menu
   var menu = admin
     ? [['Monitor Pengiriman', '#monitor-section'], ['Katalog & Transaksi', '#btitle'], ['Home', 'index.html'], ['Katalog Publik', 'katalog.html']]
     : [['Kondisi Barang Saya', '#monitor-section'], ['Riwayat & Tas', '#btitle'], ['Home', 'index.html'], ['Katalog', 'katalog.html'], ['Edukasi', 'edukasi.html']];
@@ -123,7 +121,6 @@
   });
   $('out').addEventListener('click', SKAuth.logout);
 
-  // Monitor Filter & State
   var activeFilter = 'ALL';
   var searchQuery = '';
 
@@ -153,7 +150,6 @@
     }
 
     if (!admin) {
-      // USER VIEW: Kondisi Barang Cards with 3-Step Visual Tracker
       var grid = el('div', 'row g-3');
       filtered.forEach(function (item) {
         var col = el('div', 'col-md-6 col-xl-4');
@@ -180,7 +176,6 @@
         top.appendChild(dates);
         card.appendChild(top);
 
-        // 3-Stage Stepper (Dikemas -> Diantar -> Sudah Sampai)
         var bot = el('div');
         var stepWrap = el('div', 'mstep');
         var s1 = el('div', 'mstep-bar on-1');
@@ -203,7 +198,6 @@
       });
       mbody.appendChild(grid);
     } else {
-      // ADMIN VIEW: Full Monitor Table with 1-Click Status Update, Edit & Delete
       var wrap = el('div', 'table-responsive');
       var tbl = el('table', 'dt');
       var thead = el('thead');

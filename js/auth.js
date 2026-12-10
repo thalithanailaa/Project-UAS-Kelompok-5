@@ -2,7 +2,7 @@
   'use strict';
   var KEY = 'sk-session';
   var ACC = [
-    { role: 'user', email: 'user@shoppiere.id', pass: 'user123', name: 'Rani (User)' },
+    { role: 'user', email: 'user@shoppiere.id', pass: 'user123', name: 'Athira (User)' },
     { role: 'admin', email: 'admin@shoppiere.id', pass: 'admin123', name: 'Admin Knack' }
   ];
 
