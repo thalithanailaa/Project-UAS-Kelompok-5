@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home | Shoppiere Knack</title>
+<meta name="description" content="Shoppiere Knack: thrift terkurasi dan edukasi mode sirkular untuk mendukung SDG 12 dan SDG 13.">
+<script>try{var t=localStorage.getItem('sk-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet">
+<script src="js/auth.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Lewati ke konten</a>
+<header class="site-nav" id="nav"><nav class="navbar navbar-expand-lg container" aria-label="Menu utama">
+<a class="logo" href="index.html">SHOPPIERE<br>KNACK<sup>®</sup></a>
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Buka menu"><span class="bars"></span></button>
+<div class="collapse navbar-collapse" id="menu"><ul class="navbar-nav mx-lg-auto"><li class="nav-item"><a class="nav-link active" href="index.html" aria-current="page">Home</a></li><li class="nav-item"><a class="nav-link" href="katalog.html">Katalog</a></li><li class="nav-item"><a class="nav-link" href="edukasi.html">Edukasi</a></li><li class="nav-item"><a class="nav-link" href="tentang.html">Tentang</a></li></ul>
+<div class="d-flex gap-2 align-items-center"><button class="theme" id="theme" type="button" aria-label="Ganti mode gelap/terang"><span aria-hidden="true">◐</span></button><button class="zbtn alt" id="open-bag" type="button" aria-label="Buka tas belanja">Tas (<span id="bag-count">0</span>)</button><a class="zbtn alt" id="nav-auth" href="dashboard.html">Dashboard</a><button class="zbtn alt" id="nav-logout" type="button" hidden>Keluar</button><button class="zbtn" id="mulai" type="button">Mulai Thrifting</button></div></div>
+</nav></header>
+<main id="main">
+
+<section class="container hero"><span class="tag rv">FAST FASHION IS SO OVER</span>
+<h1 class="mega"><span class="ln"><span>PAKAIAN LAMA,</span></span><span class="ln"><span>CERITA BARU.</span></span></h1>
+<div class="row g-4 align-items-end mt-2"><div class="col-lg-5 rv"><p class="lead mb-0">Jutaan baju dibuang setelah beberapa kali pakai. Belanja baju bekas pilihan kami, lengkap dengan hitungan air yang kamu hemat.</p></div><div class="col-lg-7 d-flex flex-wrap gap-3 justify-content-lg-end rv"><a class="zbtn" href="katalog.html">Lihat Katalog</a><a class="zbtn alt" href="edukasi.html">Baca Edukasi</a></div></div>
+<div class="hero-tiles rv"><div class="ph t1" role="img" aria-label="Foto model memakai baju thrift"><span class="ph-l">[FOTO MODEL]</span></div><div class="ph t2" role="img" aria-label="Foto detail baju"><span class="ph-l">[FOTO 2]</span></div><div class="burst">HEMAT<br>2.700 L<br>AIR!</div></div></section>
+<div class="marquee" aria-hidden="true"><div><span>REUSE ✱ REDUCE ✱ CIRCULAR FASHION ✱ </span><span>REUSE ✱ REDUCE ✱ CIRCULAR FASHION ✱ </span><span>REUSE ✱ REDUCE ✱ CIRCULAR FASHION ✱ </span><span>REUSE ✱ REDUCE ✱ CIRCULAR FASHION ✱ </span><span>REUSE ✱ REDUCE ✱ CIRCULAR FASHION ✱ </span><span>REUSE ✱ REDUCE ✱ CIRCULAR FASHION ✱ </span><span>REUSE ✱ REDUCE ✱ CIRCULAR FASHION ✱ </span><span>REUSE ✱ REDUCE ✱ CIRCULAR FASHION ✱ </span></div></div>
+<section class="container sec"><div class="row g-0 stats">
+<div class="col-md-4 rv"><div class="stat"><b data-count="10" data-suffix="%">10%</b>emisi karbon global berasal dari industri fesyen (UNEP).</div></div>
+<div class="col-md-4 rv" style="--d:100ms"><div class="stat"><b data-count="20" data-suffix="%">20%</b>air limbah global berasal dari tekstil dan pewarnaan.</div></div>
+<div class="col-md-4 rv" style="--d:200ms"><div class="stat"><b data-count="1" data-suffix=" truk">1 truk</b>pakaian dibuang atau dibakar setiap detik.</div></div></div></section>
+<section class="container sec"><h2 class="rv">Kenapa thrift?</h2><div class="why">
+<div class="why-row rv"><span>01</span><h3>Reuse</h3><p>Baju layak pakai dapat cerita baru di lemari orang lain, bukan di TPA.</p></div>
+<div class="why-row rv"><span>02</span><h3>Reduce</h3><p>Satu baju bekas dibeli, satu baju baru tidak perlu diproduksi.</p></div>
+<div class="why-row rv"><span>03</span><h3>Circular</h3><p>Dari ambil-pakai-buang menjadi pakai-rawat-pakai lagi.</p></div></div></section>
+<section class="container sec"><div class="d-flex flex-wrap justify-content-between align-items-end rv"><h2>Drop minggu ini</h2><a href="katalog.html" class="ulink mb-4">Lihat semua katalog →</a></div><div class="row g-4">
+<div class="col-sm-6 col-lg-3 rv" style="--d:0ms"><article class="item h-100" data-size="M" data-price="145000" data-name="Jaket Denim Oversize"><div class="ph" role="img" aria-label="Foto Jaket Denim Oversize"><span class="price">Rp145K</span><span class="ph-l">[FOTO PRODUK]</span></div><div class="item-body"><h3>Jaket Denim Oversize</h3><small>M · Kondisi 9/10</small><span class="pill">Hemat 2.700 L air</span><button class="zbtn add-bag" type="button" data-name="Jaket Denim Oversize" data-price="145000" data-water="2700">+ Tas</button></div></article></div><div class="col-sm-6 col-lg-3 rv" style="--d:80ms"><article class="item h-100" data-size="L" data-price="85000" data-name="Kemeja Flanel Kotak"><div class="ph" role="img" aria-label="Foto Kemeja Flanel Kotak"><span class="price">Rp85K</span><span class="ph-l">[FOTO PRODUK]</span></div><div class="item-body"><h3>Kemeja Flanel Kotak</h3><small>L · Kondisi 8/10</small><span class="pill">Hemat 2.700 L air</span><button class="zbtn add-bag" type="button" data-name="Kemeja Flanel Kotak" data-price="85000" data-water="2700">+ Tas</button></div></article></div><div class="col-sm-6 col-lg-3 rv" style="--d:160ms"><article class="item h-100" data-size="M" data-price="120000" data-name="Celana Cargo Vintage"><div class="ph" role="img" aria-label="Foto Celana Cargo Vintage"><span class="price">Rp120K</span><span class="ph-l">[FOTO PRODUK]</span></div><div class="item-body"><h3>Celana Cargo Vintage</h3><small>M · Kondisi 9/10</small><span class="pill">Hemat 3.800 L air</span><button class="zbtn add-bag" type="button" data-name="Celana Cargo Vintage" data-price="120000" data-water="3800">+ Tas</button></div></article></div><div class="col-sm-6 col-lg-3 rv" style="--d:240ms"><article class="item h-100" data-size="S" data-price="95000" data-name="Cardigan Rajut Krem"><div class="ph" role="img" aria-label="Foto Cardigan Rajut Krem"><span class="price">Rp95K</span><span class="ph-l">[FOTO PRODUK]</span></div><div class="item-body"><h3>Cardigan Rajut Krem</h3><small>S · Kondisi 9/10</small><span class="pill">Hemat 2.200 L air</span><button class="zbtn add-bag" type="button" data-name="Cardigan Rajut Krem" data-price="95000" data-water="2200">+ Tas</button></div></article></div></div></section>
+<section class="container sec rv"><div class="sdg"><div><h2>Bagian dari aksi global</h2><p>SDG 12 mengajak konsumsi dan produksi yang bertanggung jawab lewat reuse dan reduce. SDG 13 menekan emisi gas rumah kaca dari siklus produksi tekstil.</p><a class="zbtn alt" href="tentang.html">Baca selengkapnya</a></div><div class="circles"><div class="circle"><b>12</b>Konsumsi Bertanggung Jawab</div><div class="circle"><b>13</b>Penanganan Iklim</div></div></div></section>
+</main>
+<footer><div class="container"><div class="foot-big" aria-hidden="true">SHOPPIERE KNACK</div>
+<div class="row g-4 pt-4 align-items-end"><div class="col-md-5"><p class="mb-0">Platform thrift terkurasi untuk mode sirkular. Mendukung SDG 12 dan SDG 13.</p></div><nav class="col-md-4 foot-links" aria-label="Menu footer"><a href="index.html">Home</a><a href="katalog.html">Katalog</a><a href="edukasi.html">Edukasi</a><a href="tentang.html">Tentang</a></nav><div class="col-md-3 text-md-end"><a href="mailto:hello@shoppiereknack.id">hello@shoppiereknack.id</a></div></div></div></footer>
+<div class="modal fade" id="konfirmasi" tabindex="-1" aria-labelledby="k-title" aria-hidden="true"><div class="modal-dialog modal-dialog-centered"><div class="modal-content"><div class="modal-header"><h2 class="modal-title mb-0" id="k-title"></h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button></div><div class="modal-body" id="k-text"></div><div class="modal-footer"><button type="button" class="zbtn" id="k-yes">Ya, lanjut</button><button type="button" class="zbtn alt" data-bs-dismiss="modal">Batal</button></div></div></div></div>
+<div class="toast-container position-fixed bottom-0 start-50 translate-middle-x p-3"><div id="toast-tas" class="toast" role="status" aria-live="polite" aria-atomic="true"><div class="toast-body"></div></div></div>
+<script src="js/ui.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>

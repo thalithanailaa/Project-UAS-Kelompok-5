@@ -1,0 +1,61 @@
+/* Login + dashboard: lanjutan gaya monokrom Shoppiere Knack */
+.auth-logo{font:400 18px/1 var(--display);text-decoration:none;text-transform:uppercase;letter-spacing:-.01em}
+.auth-tag{display:inline-block;font:600 12px var(--body);letter-spacing:.12em;text-transform:uppercase;border:2px solid currentColor;border-radius:999px;padding:3px 12px}
+.auth{min-height:100vh;display:grid;grid-template-columns:1fr}
+@media(min-width:992px){.auth{grid-template-columns:1.1fr 1fr}}
+.auth-l{padding:clamp(24px,5vw,64px);display:flex;flex-direction:column;justify-content:space-between;gap:48px;background:var(--fg);color:var(--bg)}
+.auth-l a{color:var(--bg)}
+.auth-h{font-size:clamp(56px,11vw,150px);margin:20px 0 16px}
+.auth-r{display:flex;align-items:center;justify-content:center;padding:clamp(24px,5vw,64px)}
+.auth-box{width:100%;max-width:440px}
+.auth-box h2{font-size:28px;margin:28px 0 20px}
+.roles{display:grid;grid-template-columns:1fr 1fr;border:2px solid var(--line)}
+.role{min-height:48px;background:var(--bg);color:var(--fg);border:0;font:600 13px var(--body);text-transform:uppercase;letter-spacing:.1em;cursor:pointer}
+.role[aria-pressed=true]{background:var(--fg);color:var(--bg)}
+.fld{display:block;margin-bottom:18px}
+.fld label{display:block;font:600 12px var(--body);letter-spacing:.1em;text-transform:uppercase;margin-bottom:6px}
+.auth .form-control,.dtop .form-control{border:2px solid var(--line);border-radius:0;background:var(--bg);color:var(--fg);min-height:48px}
+.pw{display:flex;gap:8px}.pw .zbtn{padding:0 16px;min-height:48px}
+.err{min-height:24px;margin:0 0 12px;font-weight:600}
+.hint{border:2px dashed var(--line);padding:14px;margin-top:20px;font-size:14px;color:var(--mute)}
+.linkbtn{background:none;border:0;padding:0;font:inherit;text-decoration:underline;cursor:pointer;color:inherit}
+.dash{display:grid;min-height:100vh;grid-template-columns:240px 1fr}
+@media(min-width:1200px){.dash{grid-template-columns:240px 1fr 300px}}
+@media(max-width:767px){.dash{grid-template-columns:1fr}}
+.side{border-right:2px solid var(--line);padding:24px;display:flex;flex-direction:column;gap:24px;position:sticky;top:0;height:100vh}
+@media(max-width:767px){.side{position:static;height:auto;border-right:0;border-bottom:2px solid var(--line)}}
+.side-nav{display:flex;flex-direction:column;gap:6px;flex:1}
+.sl{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 14px;border:2px solid transparent;border-radius:999px;font:600 13px var(--body);text-transform:uppercase;letter-spacing:.08em;text-decoration:none}
+.sl.on{background:var(--fg);color:var(--bg)}
+.sl[aria-disabled=true]{opacity:.45}
+.sl small{font-size:10px}
+.dmain{padding:clamp(20px,3vw,40px);min-width:0}
+.dtop{display:flex;flex-wrap:wrap;gap:16px;align-items:flex-end;justify-content:space-between;margin-bottom:12px}
+.dtop h1{font-size:36px;margin-top:10px}
+.dtop .form-control{max-width:260px}
+.dstat{border:2px solid var(--line);padding:18px;height:100%}
+.dstat small{display:block;font:600 12px var(--body);letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+.dstat b{display:block;font:400 clamp(26px,3vw,38px)/1.1 var(--display);margin-top:8px}
+.dbox{border:2px solid var(--line);padding:clamp(18px,2.5vw,32px)}
+.dbox h2,.recent h2{font-size:24px;margin-bottom:18px}
+.dt{width:100%;border-collapse:collapse}
+.dt th,.dt td{padding:10px 8px;border-bottom:2px solid var(--line);text-align:left;font-size:15px}
+.dt th{font:600 12px var(--body);letter-spacing:.1em;text-transform:uppercase}
+.recent{border-left:2px solid var(--line);padding:24px}
+.recent li{padding:10px 0;border-bottom:1px solid var(--mute);font-size:14px}
+@media(max-width:1199px){.recent{grid-column:1/-1;border-left:0;border-top:2px solid var(--line)}}
+
+/* Monitor Pengiriman (Dikemas, Diantar, Sudah Sampai) */
+.zbtn.sm{min-height:36px;padding:6px 14px;font-size:11px}
+.sbadge{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border:2px solid var(--line);font:700 11px var(--body);text-transform:uppercase;letter-spacing:.08em}
+.sbadge.dikemas{background:#fef3c7;color:#78350f;border-color:#78350f}
+.sbadge.diantar{background:#e0f2fe;color:#075985;border-color:#075985}
+.sbadge.sampai{background:#dcfce7;color:#14532d;border-color:#14532d}
+.mcard{border:2px solid var(--line);padding:16px;background:var(--bg);height:100%;display:flex;flex-direction:column;justify-content:space-between}
+.mstep{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:12px}
+.mstep-bar{height:8px;border:1.5px solid var(--line);background:var(--soft)}
+.mstep-bar.on-1{background:#f59e0b}
+.mstep-bar.on-2{background:#0284c7}
+.mstep-bar.on-3{background:#16a34a}
+.mstep-lbl{display:flex;justify-content:space-between;font:600 11px var(--body);margin-top:6px;color:var(--mute)}
+.mstep-lbl span.act{color:var(--fg);font-weight:700}
