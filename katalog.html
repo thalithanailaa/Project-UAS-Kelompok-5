@@ -4,6 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Katalog | Shoppiere Knack</title>
+<link rel="icon" type="image/png" href="logosopir.png">
+<link rel="shortcut icon" href="logosopir.png">
+<link rel="apple-touch-icon" href="logosopir.png">
 <meta name="description" content="Katalog baju thrift terkurasi dengan estimasi air yang dihemat.">
 <script>try{var t=localStorage.getItem('sk-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,7 +21,7 @@
 <a class="logo" href="index.html">SHOPPIERE<br>KNACK<sup>®</sup></a>
 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Buka menu"><span class="bars"></span></button>
 <div class="collapse navbar-collapse" id="menu"><ul class="navbar-nav mx-lg-auto"><li class="nav-item"><a class="nav-link" href="index.html">Home</a></li><li class="nav-item"><a class="nav-link active" href="katalog.html" aria-current="page">Katalog</a></li><li class="nav-item"><a class="nav-link" href="edukasi.html">Edukasi</a></li><li class="nav-item"><a class="nav-link" href="tentang.html">Tentang</a></li></ul>
-<div class="d-flex gap-2 align-items-center"><button class="theme" id="theme" type="button" aria-label="Ganti mode gelap/terang"><span aria-hidden="true">◐</span></button><button class="zbtn alt" id="open-bag" type="button" aria-label="Buka tas belanja">Tas (<span id="bag-count">0</span>)</button><a class="zbtn alt" id="nav-auth" href="dashboard.html">Dashboard</a><button class="zbtn alt" id="nav-logout" type="button" hidden>Keluar</button><button class="zbtn" id="mulai" type="button">Mulai Thrifting</button></div></div>
+<div class="d-flex gap-2 align-items-center"><button class="theme" id="theme" type="button" aria-label="Ganti mode gelap/terang"><span aria-hidden="true">◐</span></button><button class="zbtn alt" id="open-bag" type="button" aria-label="Buka tas belanja">🧺 (<span id="bag-count">0</span>)</button><a class="zbtn alt" id="nav-auth" href="dashboard.html">Dashboard</a><button class="zbtn alt" id="nav-logout" type="button" hidden>Keluar</button><button class="zbtn" id="mulai" type="button">Mulai Thrifting</button></div></div>
 </nav></header>
 <main id="main">
 
@@ -26,7 +29,128 @@
 <section class="container sec"><form class="filter row g-3 align-items-end mb-4 rv" id="filter" aria-label="Filter katalog"><div class="col-6 col-md-3"><label for="f-size">Ukuran</label><select id="f-size" class="form-select"><option value="">Semua</option><option>S</option><option>M</option><option>L</option><option>XL</option></select></div><div class="col-6 col-md-3"><label for="f-sort">Urutkan</label><select id="f-sort" class="form-select"><option value="">Default</option><option value="asc">Harga terendah</option><option value="desc">Harga tertinggi</option></select></div><div class="col-12 col-md-4"><label for="f-q">Cari</label><input id="f-q" type="search" class="form-control" placeholder="mis. jaket"></div><div class="col-12 col-md-2"><button class="zbtn alt w-100" type="reset">Reset</button></div></form>
 <p class="small" id="count" aria-live="polite">Menampilkan 8 item</p><p class="empty" id="empty" hidden>Belum ada baju yang cocok. Coba reset filter.</p>
 <div class="row g-4" id="grid">
-<div class="col-sm-6 col-lg-3 rv" style="--d:0ms"><article class="item h-100" data-size="M" data-price="145000" data-name="Jaket Denim Oversize"><div class="ph" role="img" aria-label="Foto Jaket Denim Oversize"><span class="price">Rp145K</span><span class="ph-l">[FOTO PRODUK]</span></div><div class="item-body"><h3>Jaket Denim Oversize</h3><small>M · Kondisi 9/10</small><span class="pill">Hemat 2.700 L air</span><button class="zbtn add-bag" type="button" data-name="Jaket Denim Oversize" data-price="145000" data-water="2700">+ Tas</button></div></article></div><div class="col-sm-6 col-lg-3 rv" style="--d:80ms"><article class="item h-100" data-size="L" data-price="85000" data-name="Kemeja Flanel Kotak"><div class="ph" role="img" aria-label="Foto Kemeja Flanel Kotak"><span class="price">Rp85K</span><span class="ph-l">[FOTO PRODUK]</span></div><div class="item-body"><h3>Kemeja Flanel Kotak</h3><small>L · Kondisi 8/10</small><span class="pill">Hemat 2.700 L air</span><button class="zbtn add-bag" type="button" data-name="Kemeja Flanel Kotak" data-price="85000" data-water="2700">+ Tas</button></div></article></div><div class="col-sm-6 col-lg-3 rv" style="--d:160ms"><article class="item h-100" data-size="M" data-price="120000" data-name="Celana Cargo Vintage"><div class="ph" role="img" aria-label="Foto Celana Cargo Vintage"><span class="price">Rp120K</span><span class="ph-l">[FOTO PRODUK]</span></div><div class="item-body"><h3>Celana Cargo Vintage</h3><small>M · Kondisi 9/10</small><span class="pill">Hemat 3.800 L air</span><button class="zbtn add-bag" type="button" data-name="Celana Cargo Vintage" data-price="120000" data-water="3800">+ Tas</button></div></article></div><div class="col-sm-6 col-lg-3 rv" style="--d:240ms"><article class="item h-100" data-size="S" data-price="95000" data-name="Cardigan Rajut Krem"><div class="ph" role="img" aria-label="Foto Cardigan Rajut Krem"><span class="price">Rp95K</span><span class="ph-l">[FOTO PRODUK]</span></div><div class="item-body"><h3>Cardigan Rajut Krem</h3><small>S · Kondisi 9/10</small><span class="pill">Hemat 2.200 L air</span><button class="zbtn add-bag" type="button" data-name="Cardigan Rajut Krem" data-price="95000" data-water="2200">+ Tas</button></div></article></div><div class="col-sm-6 col-lg-3 rv" style="--d:0ms"><article class="item h-100" data-size="L" data-price="175000" data-name="Varsity Jacket Merah"><div class="ph" role="img" aria-label="Foto Varsity Jacket Merah"><span class="price">Rp175K</span><span class="ph-l">[FOTO PRODUK]</span></div><div class="item-body"><h3>Varsity Jacket Merah</h3><small>L · Kondisi 8/10</small><span class="pill">Hemat 3.000 L air</span><button class="zbtn add-bag" type="button" data-name="Varsity Jacket Merah" data-price="175000" data-water="3000">+ Tas</button></div></article></div><div class="col-sm-6 col-lg-3 rv" style="--d:80ms"><article class="item h-100" data-size="S" data-price="55000" data-name="Baby Tee Putih"><div class="ph" role="img" aria-label="Foto Baby Tee Putih"><span class="price">Rp55K</span><span class="ph-l">[FOTO PRODUK]</span></div><div class="item-body"><h3>Baby Tee Putih</h3><small>S · Kondisi 9/10</small><span class="pill">Hemat 2.700 L air</span><button class="zbtn add-bag" type="button" data-name="Baby Tee Putih" data-price="55000" data-water="2700">+ Tas</button></div></article></div><div class="col-sm-6 col-lg-3 rv" style="--d:160ms"><article class="item h-100" data-size="M" data-price="90000" data-name="Rok Plisket Navy"><div class="ph" role="img" aria-label="Foto Rok Plisket Navy"><span class="price">Rp90K</span><span class="ph-l">[FOTO PRODUK]</span></div><div class="item-body"><h3>Rok Plisket Navy</h3><small>M · Kondisi 9/10</small><span class="pill">Hemat 2.000 L air</span><button class="zbtn add-bag" type="button" data-name="Rok Plisket Navy" data-price="90000" data-water="2000">+ Tas</button></div></article></div><div class="col-sm-6 col-lg-3 rv" style="--d:240ms"><article class="item h-100" data-size="XL" data-price="110000" data-name="Kaos Band Vintage"><div class="ph" role="img" aria-label="Foto Kaos Band Vintage"><span class="price">Rp110K</span><span class="ph-l">[FOTO PRODUK]</span></div><div class="item-body"><h3>Kaos Band Vintage</h3><small>XL · Kondisi 8/10</small><span class="pill">Hemat 2.700 L air</span><button class="zbtn add-bag" type="button" data-name="Kaos Band Vintage" data-price="110000" data-water="2700">+ Tas</button></div></article></div></div></section>
+
+<div class="col-sm-6 col-lg-3 rv" style="--d:0ms">
+  <article class="item h-100" data-size="M" data-price="145000" data-name="Jaket Denim Oversize">
+    <div class="ph">
+      <span class="price">Rp145K</span>
+      <img src="foto web/Jaketdenim.JPG" alt="Jaket Denim Oversize">
+    </div>
+    <div class="item-body">
+      <h3>Jaket Denim Oversize</h3>
+      <small>M · Kondisi 9/10</small>
+      <span class="pill">Hemat 2.700 L air</span>
+      <button class="zbtn add-bag" type="button" data-name="Jaket Denim Oversize" data-price="145000" data-water="2700">+ Tas</button>
+    </div>
+  </article>
+</div>
+
+<div class="col-sm-6 col-lg-3 rv" style="--d:80ms">
+  <article class="item h-100" data-size="L" data-price="85000" data-name="Kemeja Flanel Kotak">
+    <div class="ph">
+      <span class="price">Rp85K</span>
+      <img src="foto web/KemejaFlanel.jpg" alt="Kemeja Flanel Kotak">
+    </div>
+    <div class="item-body">
+      <h3>Kemeja Flanel Kotak</h3>
+      <small>L · Kondisi 8/10</small>
+      <span class="pill">Hemat 2.700 L air</span>
+      <button class="zbtn add-bag" type="button" data-name="Kemeja Flanel Kotak" data-price="85000" data-water="2700">+ Tas</button>
+    </div>
+  </article>
+</div>
+
+<div class="col-sm-6 col-lg-3 rv" style="--d:160ms">
+  <article class="item h-100" data-size="M" data-price="120000" data-name="Celana Cargo Vintage">
+    <div class="ph">
+      <span class="price">Rp120K</span>
+      <img src="foto web/CelanaCargoVintage.jpg" alt="Celana Cargo Vintage">
+    </div>
+    <div class="item-body">
+      <h3>Celana Cargo Vintage</h3>
+      <small>M · Kondisi 9/10</small>
+      <span class="pill">Hemat 3.800 L air</span>
+      <button class="zbtn add-bag" type="button" data-name="Celana Cargo Vintage" data-price="120000" data-water="3800">+ Tas</button>
+    </div>
+  </article>
+</div>
+
+<div class="col-sm-6 col-lg-3 rv" style="--d:240ms">
+  <article class="item h-100" data-size="S" data-price="95000" data-name="Cardigan Rajut Krem">
+    <div class="ph">
+      <span class="price">Rp95K</span>
+      <img src="foto web/Cardiganrajut.jpg" alt="Cardigan Rajut Krem">
+    </div>
+    <div class="item-body">
+      <h3>Cardigan Rajut Krem</h3>
+      <small>S · Kondisi 9/10</small>
+      <span class="pill">Hemat 2.200 L air</span>
+      <button class="zbtn add-bag" type="button" data-name="Cardigan Rajut Krem" data-price="95000" data-water="2200">+ Tas</button>
+    </div>
+  </article>
+</div>
+
+<div class="col-sm-6 col-lg-3 rv" style="--d:0ms">
+  <article class="item h-100" data-size="L" data-price="175000" data-name="Varsity Jacket Merah">
+    <div class="ph">
+      <span class="price">Rp175K</span>
+      <img src="foto web/VarsityJacket.jpg" alt="Varsity Jacket Merah">
+    </div>
+    <div class="item-body">
+      <h3>Varsity Jacket Merah</h3>
+      <small>L · Kondisi 8/10</small>
+      <span class="pill">Hemat 3.000 L air</span>
+      <button class="zbtn add-bag" type="button" data-name="Varsity Jacket Merah" data-price="175000" data-water="3000">+ Tas</button>
+    </div>
+  </article>
+</div>
+
+<div class="col-sm-6 col-lg-3 rv" style="--d:80ms">
+  <article class="item h-100" data-size="S" data-price="55000" data-name="Baby Tee Putih">
+    <div class="ph">
+      <span class="price">Rp55K</span>
+      <img src="foto web/WhiteBabyTee.jpg" alt="Baby Tee Putih">
+    </div>
+    <div class="item-body">
+      <h3>Baby Tee Putih</h3>
+      <small>S · Kondisi 9/10</small>
+      <span class="pill">Hemat 2.700 L air</span>
+      <button class="zbtn add-bag" type="button" data-name="Baby Tee Putih" data-price="55000" data-water="2700">+ Tas</button>
+    </div>
+  </article>
+</div>
+
+<div class="col-sm-6 col-lg-3 rv" style="--d:160ms">
+  <article class="item h-100" data-size="M" data-price="90000" data-name="Rok Plisket Navy">
+    <div class="ph">
+      <span class="price">Rp90K</span>
+      <img src="foto web/MidSkirt.jpg" alt="Rok Plisket Navy">
+    </div>
+    <div class="item-body">
+      <h3>Rok Plisket Navy</h3>
+      <small>M · Kondisi 9/10</small>
+      <span class="pill">Hemat 2.000 L air</span>
+      <button class="zbtn add-bag" type="button" data-name="Rok Plisket Navy" data-price="90000" data-water="2000">+ Tas</button>
+    </div>
+  </article>
+</div>
+
+<div class="col-sm-6 col-lg-3 rv" style="--d:240ms">
+  <article class="item h-100" data-size="XL" data-price="110000" data-name="Kaos Band Vintage">
+    <div class="ph">
+      <span class="price">Rp110K</span>
+      <img src="foto web/KaosBand.jpg" alt="Kaos Band Vintage">
+    </div>
+    <div class="item-body">
+      <h3>Kaos Band Vintage</h3>
+      <small>XL · Kondisi 8/10</small>
+      <span class="pill">Hemat 2.700 L air</span>
+      <button class="zbtn add-bag" type="button" data-name="Kaos Band Vintage" data-price="110000" data-water="2700">+ Tas</button>
+    </div>
+  </article>
+</div>
+
+</div></section>
 <section class="container sec rv"><div class="cta"><h2>Mau tahu kenapa ini penting?</h2><a class="zbtn alt" href="edukasi.html">Baca Edukasi</a></div></section>
 </main>
 <footer><div class="container"><div class="foot-big" aria-hidden="true">SHOPPIERE KNACK</div>
